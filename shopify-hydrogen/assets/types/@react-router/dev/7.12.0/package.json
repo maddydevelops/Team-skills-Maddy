@@ -158,7 +158,7 @@
     "README.md"
   ],
   "scripts": {
-    "build": "node init && wireit",
+    "build": "wireit",
     "typecheck": "tsc"
   }
 }

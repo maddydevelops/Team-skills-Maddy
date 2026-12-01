@@ -156,7 +156,7 @@
     "node": ">=20.0.0"
   },
   "scripts": {
-    "build": "node init && wireit",
+    "build": "wireit",
     "watch": "tsup --watch & tsup --config tsup.config.rsc.ts --watch",
     "typecheck": "tsc"
   }

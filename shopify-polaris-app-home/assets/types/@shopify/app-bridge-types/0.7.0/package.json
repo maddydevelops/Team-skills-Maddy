@@ -30,7 +30,7 @@
   ],
   "scripts": {
     "prebuild": "mkdir -p ./dist && touch ./dist/index.mjs",
-    "build": "node init && npm run prebuild && cjyes && node ./scripts/build.mjs",
+    "build": "npm run prebuild && cjyes && node ./scripts/build.mjs",
     "type-check": "tsc -p tests"
   }
 }

@@ -49,9 +49,9 @@
   "scripts": {
     "lint:eslint": "eslint test/**/*.ts",
     "prepare": "mkdirp lib/",
-    "build:generate": "node init && schema-dts-gen > lib/schema.ts",
-    "build:compile": "node init && tsc -p .",
-    "build": "node init && npm run build:generate && npm run build:compile",
+    "build:generate": "schema-dts-gen > lib/schema.ts",
+    "build:compile": "tsc -p .",
+    "build": "npm run build:generate && npm run build:compile",
     "test": "npm run build && tsc -p test/"
   },
   "license": "Apache-2.0"
